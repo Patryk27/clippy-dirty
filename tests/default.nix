@@ -52,8 +52,9 @@ let
 
       cp -avr ${src}/fixtures /tmp/test
       cd /tmp/test
-      chmod 777 .
+      chmod -R u+w .
       mv git .git
+      mkdir -p .git/refs
       mkdir target
 
       ${cmd} \
